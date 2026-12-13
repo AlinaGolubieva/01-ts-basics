@@ -1,7 +1,7 @@
-interface Product {
+type Product = {
   id: number;
   title: string;
-}
+};
 
 const usernames: string[] = ["alice", "bob", "charlie"];
 
